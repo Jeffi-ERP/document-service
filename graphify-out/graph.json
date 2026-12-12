@@ -1075,7 +1075,7 @@
 {"label":"scriptFonts()","file_type":"code","source_file":"packages/i18n/src/pdf-fonts.ts","source_location":"L92","_origin":"ast","id":"src_pdf_fonts_scriptfonts","external":true,"unit":"packages"},
 {"label":"scriptsIn()","file_type":"code","source_file":"packages/i18n/src/pdf-fonts.ts","source_location":"L39","_origin":"ast","id":"src_pdf_fonts_scriptsin","external":true,"unit":"packages"},
 {"label":"controlPlanePool()","file_type":"code","source_file":"packages/tenancy/src/pools.ts","source_location":"L45","_origin":"ast","id":"src_pools_controlplanepool","external":true,"unit":"packages"},
-{"label":"endCachedPools()","file_type":"code","source_file":"packages/tenancy/src/pools.ts","source_location":"L163","_origin":"ast","id":"src_pools_endcachedpools","external":true,"unit":"packages"},
+{"label":"endCachedPools()","file_type":"code","source_file":"packages/tenancy/src/pools.ts","source_location":"L165","_origin":"ast","id":"src_pools_endcachedpools","external":true,"unit":"packages"},
 {"label":"mainPool()","file_type":"code","source_file":"packages/tenancy/src/pools.ts","source_location":"L71","_origin":"ast","id":"src_pools_mainpool","external":true,"unit":"packages"},
 {"label":"probes.ts","file_type":"code","source_file":"packages/tenancy/src/probes.ts","source_location":"L1","_origin":"ast","id":"src_probes","external":true,"unit":"packages"},
 {"label":"pingPool()","file_type":"code","source_file":"packages/tenancy/src/probes.ts","source_location":"L96","_origin":"ast","id":"src_probes_pingpool","external":true,"unit":"packages"},
